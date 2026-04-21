@@ -1,0 +1,6 @@
+2026-04-21 22:35:45,368 - INFO - Placing order: BTCUSDT, BUY, MARKET, qty=0.01, price=None
+2026-04-21 22:35:46,155 - INFO - Response: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-04-21 22:43:10,965 - INFO - Placing order: BTCUSDT, BUY, MARKET, qty=0.01, price=None
+2026-04-21 22:43:11,748 - INFO - Response: {'orderId': 13058378644, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'bh1m6TetZonJQYRV0OS8Fv', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776791592441}
+2026-04-21 22:45:39,360 - INFO - Placing order: BTCUSDT, SELL, LIMIT, qty=0.01, price=30000.0
+2026-04-21 22:45:40,399 - INFO - Response: {'code': -4024, 'msg': "Limit price can't be lower than 71638.63."}
